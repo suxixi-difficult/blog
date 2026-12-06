@@ -5,7 +5,7 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "",
 
 	// 公告内容
-	content: "欢迎来到我的博客！这是一则示例公告。",
+	content: "欢迎来到 UEGameLearn！这里记录 Unreal Engine 学习与游戏开发实践。",
 
 	// 是否允许用户关闭公告
 	closable: true,

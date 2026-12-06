@@ -38,6 +38,14 @@ const coverPositionClass =
   data-column-width={columnWidth}
   style={`--post-card-min-width: ${columnWidth}px;`}
 >
+  {page.data.length === 0 && (
+    <section class="card-base p-8 md:p-12 text-center" aria-labelledby="empty-posts-title">
+      <div class="text-xs font-semibold tracking-widest text-(--primary) mb-3">UEGAMELEARN</div>
+      <h2 id="empty-posts-title" class="text-2xl font-bold text-90 mb-3">学习记录，即将开始</h2>
+      <p class="text-75 leading-relaxed">这里将分享 Unreal Engine 学习笔记与游戏开发实践，敬请期待。</p>
+      <p class="text-sm text-50 mt-4">暂无文章</p>
+    </section>
+  )}
   {
     page.data.map((entry: PostEntry, index: number) => (
       <PostCard
