@@ -1,0 +1,87 @@
+/* Blue and white palette, shared by the homepage and article pages. */
+body.blue-white-theme {
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html:not(.dark) body.blue-white-theme {
+  --primary: #2463ba;
+  --page-bg: #f1f7fd;
+  --card-bg: #ffffff;
+  --card-bg-transparent: rgb(255 255 255 / 92%);
+  --deep-text: #18395e;
+  --title-active: #174d98;
+  --content-meta: #526b85;
+  --line-divider: #dce8f5;
+  --line-color: #d3e2f2;
+  --meta-divider: #bed2e8;
+  --btn-content: #245da4;
+  --btn-regular-bg: #eaf3ff;
+  --btn-regular-bg-hover: #dcecff;
+  --btn-regular-bg-active: #cfe3fb;
+  --btn-plain-bg-hover: #eaf3ff;
+  --btn-plain-bg-active: #dcecff;
+  --btn-card-bg-hover: #f3f8ff;
+  --btn-card-bg-active: #e5f0ff;
+  --selection-bg: #cde3ff;
+  --muted: #edf4fc;
+  --link-underline: #a8c9f0;
+  --link-hover: #eaf3ff;
+  --link-active: #dcecff;
+  color: #314d69;
+  background-color: var(--page-bg);
+  background-image: radial-gradient(ellipse at 0 15%, #e3f0ff 0, transparent 55%);
+}
+
+html:not(.dark) body.blue-white-theme .text-90,
+html:not(.dark) body.blue-white-theme .post-card-title,
+html:not(.dark) body.blue-white-theme :is(h1, h2, h3, h4, h5, h6) {
+  color: #18395e;
+}
+
+html:not(.dark) body.blue-white-theme .text-75 {
+  color: #42617e;
+}
+
+html:not(.dark) body.blue-white-theme .text-50 {
+  color: #607a94;
+}
+
+html:not(.dark) body.blue-white-theme .post-card-title:hover {
+  color: var(--primary);
+}
+
+html:not(.dark) body.blue-white-theme :is(.card-base, .card-base-transparent) {
+  border-color: #dce8f5;
+  box-shadow: 0 6px 24px -16px rgb(39 87 143 / 22%);
+}
+
+body.blue-white-theme :is(.banner-title, .banner-page-title, .banner-page-title-text) {
+  color: #16457c;
+  text-shadow: none !important;
+  letter-spacing: -0.035em;
+}
+
+body.blue-white-theme .banner-subtitle {
+  color: #355f8a;
+  text-shadow: none !important;
+}
+
+body.blue-white-theme .banner-link {
+  color: #245da4;
+  background: rgb(255 255 255 / 80%);
+  border-color: rgb(118 165 217 / 30%);
+}
+
+body.blue-white-theme .banner-link:hover {
+  color: #174d98;
+  background: #ffffff;
+}
+
+html:not(.dark) body.blue-white-theme #navbar > div {
+  border-color: rgb(128 171 217 / 24%);
+}
+
+body.blue-white-theme .custom-md {
+  line-height: 1.85;
+}
